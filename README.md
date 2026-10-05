@@ -7,7 +7,7 @@ Hi 👋 My name is Hedieh Jamili
 I am a backend developer with 4 years of programming experience, starting with Python and later specializing in .NET backend development. I hold a Bachelor’s degree in Computer Engineering from Sadjad University of Technology and  currently pursuing a Master’s degree in Artificial Intelligence at Azad University.  
 I am passionate about building scalable backend systems and exploring AI and NLP research.
 
-* 🌍  I'm based in IRAN, Mashhad
+* 🌍  I'm based in Turkey, Istanbul
 * 🖥️  See my portfolio at [LinkedIn](http://www.linkedin.com/in/hediye-jamili/)
 * ✉️  You can contact me at [hediehjamili79@gmail.com](mailto:hediehjamili79@gmail.com)
 * 🚀  I'm currently working on [Sadgan Company](http://sadgan.com/)
